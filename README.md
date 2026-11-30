@@ -2,7 +2,7 @@
 - 👀 I’m interested in Front-end Web development | Python-Development
 - 🌱 I’m currently learning  Python-Development
 - 💞️ I’m looking to collaborate on ...
-- 📫 How to reach me -: shrivastavadevansh2004@gmail.com 
+- 📫 How to reach me -: dshrivastava2805@gmail.com 
 
 <!---
 Devanshshrivastav/Devanshshrivastav is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
