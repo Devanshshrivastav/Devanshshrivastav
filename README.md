@@ -1,6 +1,7 @@
 - 👋 Hi, I’m @Devanshshrivastav
-- 👀 I’m interested in Front-end Web development | Python-Development
-- 🌱 I’m currently learning  Python-Development
+- 👀 I’m interested in Front-End
+  development | Python-Development | C++
+- 🌱 I’m currently learning  Back-End Development
 - 💞️ I’m looking to collaborate on ...
 - 📫 How to reach me -: dshrivastava2805@gmail.com 
 
