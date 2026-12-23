@@ -37,6 +37,6 @@ quest: Master the server side
 
 <img src="https://streak-stats.demolab.com?user=Devanshshrivastav&background=14171A&border=2EE88A&ring=2EE88A&fire=B8C0C8&currStreakLabel=2EE88A&sideLabels=C9D1D9&currStreakNum=C9D1D9&sideNums=C9D1D9&dates=8B949E" alt="GitHub streak"/>
 
-**`> The sanctum never sleeps. Commit._`**
+**`> The sanctum never sleeps.`**
 
 </div>
